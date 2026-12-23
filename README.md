@@ -6,7 +6,7 @@
 
 ![Sankhya](https://img.shields.io/badge/ERP-Sankhya-00875A) ![SQL](https://img.shields.io/badge/SQL-Filtros-336791) ![Fiscal](https://img.shields.io/badge/Fiscal-NF--e%20%7C%20MDF--e-orange) ![Chamados](https://img.shields.io/badge/Chamados-9-blue)
 
-**Autor:** SEU NOME · [LinkedIn](https://www.linkedin.com/in/SEU-USUARIO)
+**Autor:** MARCELINO ALBUQUERQUE · [LinkedIn]([https://www.linkedin.com/in/SEU-USUARIO](https://www.linkedin.com/in/marcelino-albuquerque-developer/))
 
 </div>
 
